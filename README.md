@@ -1,76 +1,119 @@
-<h1 align="center">Hi 👋, I'm Samir K C</h1>
-<h3 align="center">Software Engineer | Msc. IT Student | Eclectic</h3>
+<sub><i>Updating samirkc.com & migrating project repos. A few links below are coming online shortly.</i></sub>
 
-<p align="left"> <a href="https://twitter.com/dwskme" target="blank"><img src="https://img.shields.io/twitter/follow/dwskme?logo=twitter&style=for-the-badge" alt="dwskme" /></a> </p>
+<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXVlcGNsYTI2cmxmcGR0eDZjbnlpZzVhY29ybnJyMjR3YW92YnllNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AO5qaphTxRnyw/giphy.gif" width="225" alt="Knight" />
 
-<div align="right">
-<img src="https://media.tenor.com/Ps6hIGTY_84AAAAi/ok.gif" align="right" height="250" width="250" />
-</div>  
-  
+### Samir K C &nbsp;`d(-_-)b`
 
-- 🌱 I’m currently learning: Microservices, AI, ML and System Designs.
+```text
+$ whoami
 
-- 👨‍💻 All of my projects are available at [samirkc.com/projects](https://samirkc.com/projects)
+  name       Samir K C
+  role       Software, Automation, MLOps & AISec Engineer
+  based      Germany (M.Sc. IT @ TH OWL)
 
-- 💬 We can talk about ** Software Development | AI & ML | Anime | Football | Life & Philosophy **
+  building   intelligent system, automatons & secure AI.
+  learning   distributed systems, MLSec, AIOps.
+  fun fact   happiest in CLI, Music & Nature.
 
-- 📫 How to reach me ** officialsamirkc@gmail.com **
+  off-screen football, gym, sketches & new hobbies...
+  status     open to Werkstudent / HiWi or Full-time roles in DE
+```
 
-- 📄 Know about my experiences [samirkc.com/resume](https://samirkc.com/resume)
+<a href="https://samirkc.com"><img src="https://api.iconify.design/lucide/globe.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;samirkc.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://samirkc.com/projects"><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://samirkc.com/resume"><img src="https://api.iconify.design/lucide/file-text.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/samirkc"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%238b949e&width=12&height=12" width="12" height="12" alt="" />&nbsp;LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:officialsamirkc@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Email</a>
 
-- ⚡ Fun fact ** I love CLI. ;) **  
+<br />
 
-<br/>  
+## Tech Stack
 
+**Backend & Data**
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+<img src="https://skillicons.dev/icons?i=python,go,ts,nodejs,fastapi,postgres,redis" alt="Python, Go, TypeScript, Node.js, FastAPI, PostgreSQL, Redis" />
 
+**AI, Vision & Automation**
 
-### Languages  
-<div align="center">  
-<a href="https://go.dev/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/go-original.svg" alt="Go" height="75" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="75" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="75" /></a>  
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV" />
 
-</div>
+**Cloud, Infra & Streaming**
 
-</td><td valign="top" width="33%">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions" alt="Docker, Kubernetes, GitHub Actions" />
 
+**SecOps & CLI**
 
-### Frameworks & DB's  
-<div align="center">  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="75" /></a>  
-<a href="https://www.postgresql.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/postgresql-original-wordmark.svg" alt="PostgreSQL" height="75" /></a>  
-<a href="https://redis.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/redis-original-wordmark.svg" alt="Redis" height="75" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="75" /></a>  
-</div>
+<img src="https://skillicons.dev/icons?i=linux,bash,neovim" alt="Linux, Bash, Neovim" />
 
-</td><td valign="top" width="33%">
+<br />
 
+## Selected Projects
 
-### Others...
-<div align="center">  
-<a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="75" /></a>  
-<a href="https://kubernetes.io/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kubernetes-icon.svg" alt="Kubernetes" height="75" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="75" /></a>  
-<a href="https://www.gnu.org/software/bash/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gnu_bash-icon.svg" alt="Bash" height="75" /></a>  
-<a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="75" /></a>  
-<a href="https://www.latex-project.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/latex.png" alt="LaTeX" height="75" /></a>  
-</div>
+#### SOC Alert Triage Copilot &nbsp;<sub>`in progress`</sub>
 
-</td></tr></table>  
+> Human-in-the-loop security agent enriching Wazuh SIEM alerts via read-only MCP tools, MITRE ATT&CK mapping, and n8n analyst approval gates.
+>
+> <sub>`Python` · `FastAPI` · `Wazuh SIEM` · `MCP` · `n8n`</sub>
 
-<br/>  
+<br />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/dwskme" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="dwsk69" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/samirkc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="samirkc" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dwskme" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dwskme" height="30" width="40" /></a>
-</p>
+#### LLM Security Gateway &nbsp;<sub>`in progress`</sub>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dwskme&show_icons=true&locale=en&layout=compact" alt="dwskme" /></p>
+> Low-latency Go and FastAPI reverse proxy enforcing GDPR PII redaction, prompt-injection scoring, token budgets, and OWASP LLM Top 10 CI tests.
+>
+> <sub>`Go` · `FastAPI` · `ONNX` · `PostgreSQL` · `OWASP`</sub>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dwskme&show_icons=true&locale=en" alt="dwskme" /></p>
+<br />
 
+#### Autonomous Lane-Keeping Robot &nbsp;·&nbsp; <sub>[Source Code ↗](https://github.com/dwskme/rosbot_3)</sub>
+
+> ROS 2 lane-keeping pipeline on NVIDIA Jetson Nano pairing UNet road segmentation (~26k frames) with decoupled perception and PID steering nodes.
+>
+> <sub>`ROS 2` · `Python` · `PyTorch` · `OpenCV` · `ONNX` · `Jetson Nano`</sub>
+
+<br />
+
+#### LedgerGuard Payment & Risk Pipeline &nbsp;<sub>`in progress`</sub>
+
+> High-throughput Go, Redis Lua, Kafka, and Spark Structured Streaming payment ledger with idempotent PostgreSQL writes and Grafana SLO telemetry.
+>
+> <sub>`Go` · `Apache Kafka` · `Spark` · `Redis` · `PostgreSQL` · `Grafana`</sub>
+
+<br />
+
+<details>
+<summary>More projects &amp; experiments (6)</summary>
+
+<br />
+
+- **ADODRS — Traffic Scene Object Detection** · [Source Code ↗](https://github.com/dwskme/ADODRS)  
+  YOLOv8 road-scene detector trained on BDD100K with custom annotation conversion and dashcam video inference.
+
+- **ML Supply-Chain & Admission Guard** *(in progress)*  
+  Keyless Sigstore Cosign signing, CycloneDX ML-BOM generation, and Kyverno Kubernetes policies blocking unsigned model containers.
+
+- **Cloud-Native LLM Inference Platform** *(in progress)*  
+  Kubernetes vLLM serving stack with KEDA queue-depth autoscaling, Prometheus metrics, and eval-gated canary rollouts.
+
+- **Self-Hosted n8n Automation Suite** *(in progress)*  
+  Dockerized n8n + PostgreSQL orchestrating event-driven webhooks, OAuth2 integrations, and audit-logged workflows.
+
+- **dwSearchMe** · [Source Code ↗](https://github.com/dwskme/dwSearchMe)  
+  Lightweight full-text search engine built in Go.
+
+- **Dotfiles** · [Source Code ↗](https://github.com/dwskme/dotfiles)  
+  Personal shell, Neovim, and CLI environment configuration.
+
+</details>
+
+<br />
+
+## Experience
+
+● &nbsp;**Mutares SE & Co. KGaA** — *Working Student, Software Developer*  
+│ &nbsp;<sub>`02/2025 – 08/2025` · Munich, Germany</sub>  
+│ &nbsp;<sub>Built maintenance planning apps, Power Automate workflows, and custom JavaScript extensions.</sub>  
+│  
+● &nbsp;**TH OWL University of Applied Sciences** — *M.Sc. Information Technology*  
+│ &nbsp;<sub>`10/2024 – Present` · Lemgo, Germany</sub>  
+│ &nbsp;<sub>Focus on distributed systems, ROS 2 computer vision, applied AI & SecOps.</sub>  
+│  
+○ &nbsp;**DOGMA Group** — *Software Developer*  
+&nbsp;&nbsp;&nbsp;<sub>`08/2022 – 09/2024` · United Kingdom</sub>  
+&nbsp;&nbsp;&nbsp;<sub>Shipped REST APIs, Go & .NET backend services, Azure AD / RBAC, and process automation.</sub>
