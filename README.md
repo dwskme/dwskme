@@ -1,4 +1,4 @@
-<sub><i>Updating samirkc.com & migrating project repos. A few links below are coming online shortly.</i></sub>
+<sub><i>Updating samirkc.vercel.appp & migrating project repos. A few links below are coming online shortly.</i></sub>
 
 <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbXVlcGNsYTI2cmxmcGR0eDZjbnlpZzVhY29ybnJyMjR3YW92YnllNiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AO5qaphTxRnyw/giphy.gif" width="225" alt="Knight" />
 
@@ -19,7 +19,7 @@ $ whoami
   status     open to Werkstudent / HiWi or Full-time roles in DE
 ```
 
-<a href="https://samirkc.com"><img src="https://api.iconify.design/lucide/globe.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;samirkc.com</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://samirkc.com/projects"><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://samirkc.com/resume"><img src="https://api.iconify.design/lucide/file-text.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/samirkc"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%238b949e&width=12&height=12" width="12" height="12" alt="" />&nbsp;LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:officialsamirkc@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Email</a>
+<a href="https://samirkc.vercel.appp"><img src="https://api.iconify.design/lucide/globe.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;samirkc.vercel.appp</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://samirkc.vercel.appp/projects"><img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Projects</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://samirkc.vercel.appp/resume"><img src="https://api.iconify.design/lucide/file-text.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/samirkc"><img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%238b949e&width=12&height=12" width="12" height="12" alt="" />&nbsp;LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="mailto:officialsamirkc@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%238b949e&width=13&height=13" width="13" height="13" alt="" />&nbsp;Email</a>
 
 <br />
 
