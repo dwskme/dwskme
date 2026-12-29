@@ -1,0 +1,138 @@
+<svg width="920" height="352" viewBox="0 0 920 352" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Samir K C — Software &amp; AI Systems Engineer">
+  <defs>
+    <linearGradient id="tn-light-border" x1="0" y1="42" x2="568" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e7de9"/>
+      <stop offset="100%" stop-color="#9854f1"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Top Waybar -->
+  <rect x="0.5" y="0.5" width="919" height="30" rx="9" fill="#f2f3f7" stroke="#d0d5e3" stroke-width="1"/>
+  <rect x="14" y="11.5" width="22" height="8" rx="4" fill="#2e7de9"/>
+  <circle cx="48" cy="15.5" r="3.5" fill="#d0d5e3"/>
+  <circle cx="62" cy="15.5" r="3.5" fill="#d0d5e3"/>
+  <circle cx="76" cy="15.5" r="3.5" fill="#d0d5e3"/>
+  <circle cx="90" cy="15.5" r="3.5" fill="#d0d5e3"/>
+
+  <text x="460" y="19.5" text-anchor="middle" class="mono" font-size="11" fill="#555c72">dwskme@owl <tspan fill="#848cb5">·</tspan> ghostty <tspan fill="#848cb5">·</tspan> nvim</text>
+
+  <circle cx="734" cy="15.5" r="3" fill="#587539"/>
+  <text x="745" y="19.5" class="mono" font-size="11" fill="#2c3245">open to roles</text>
+  <text x="838" y="19.5" class="mono" font-size="11" fill="#848cb5">·</text>
+  <text x="849" y="19.5" class="mono" font-size="11" fill="#555c72">lemgo, de</text>
+
+  <!-- Left Hero Pane -->
+  <rect x="0.6" y="42.6" width="566.8" height="196.8" rx="12" fill="#f2f3f7" stroke="url(#tn-light-border)" stroke-width="1.25"/>
+
+  <!-- Subtle right-side geometric contour accent -->
+  <g transform="translate(426, 72)" opacity="0.22" fill="none">
+    <circle cx="60" cy="68" r="54" stroke="#2e7de9" stroke-width="1"/>
+    <circle cx="60" cy="68" r="34" stroke="#9854f1" stroke-width="1" stroke-dasharray="3 5"/>
+    <polygon points="60,34 90,51 90,85 60,102 30,85 30,51" stroke="#007197" stroke-width="1.1"/>
+    <circle cx="60" cy="34" r="2.5" fill="#007197"/>
+    <circle cx="90" cy="85" r="2.5" fill="#9854f1"/>
+    <circle cx="30" cy="85" r="2.5" fill="#2e7de9"/>
+  </g>
+
+  <text x="30" y="77" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#007197">SAMIR K C · @DWSKME</text>
+
+  <text x="30" y="113" class="sans" font-size="25" font-weight="700" letter-spacing="-0.5" fill="#2c3245">Software &amp; AI Systems Engineer</text>
+  <text x="30" y="138" class="sans" font-size="14" font-weight="500" fill="#2e7de9">Secure AI Systems &amp; Automation Services.</text>
+
+  <text x="30" y="172" class="mono" font-size="11.5" fill="#848cb5">edu</text>
+  <text x="68" y="172" class="mono" font-size="11.5" fill="#2c3245">M.Sc. IT @ TH OWL · Lemgo, DE</text>
+
+  <text x="30" y="192" class="mono" font-size="11.5" fill="#848cb5">env</text>
+  <text x="68" y="192" class="mono" font-size="11.5" fill="#2c3245">Rift · Ghostty · Zellij · Neovim</text>
+
+  <!-- Sleek 6-bar Tokyo Night Day color swatch -->
+  <g transform="translate(30, 214)">
+    <rect x="0" y="0" width="18" height="4" rx="2" fill="#f52a65"/>
+    <rect x="23" y="0" width="18" height="4" rx="2" fill="#8c6c3e"/>
+    <rect x="46" y="0" width="18" height="4" rx="2" fill="#587539"/>
+    <rect x="69" y="0" width="18" height="4" rx="2" fill="#007197"/>
+    <rect x="92" y="0" width="18" height="4" rx="2" fill="#2e7de9"/>
+    <rect x="115" y="0" width="18" height="4" rx="2" fill="#9854f1"/>
+  </g>
+
+  <!-- Right Focus Pane -->
+  <rect x="580.5" y="42.5" width="339" height="197" rx="12" fill="#f2f3f7" stroke="#d0d5e3" stroke-width="1"/>
+  <text x="606" y="72" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#848cb5">FOCUS</text>
+
+  <rect x="606" y="90" width="3" height="24" rx="1.5" fill="#2e7de9"/>
+  <text x="620" y="100" class="sans" font-size="13" font-weight="600" fill="#2c3245">Backend</text>
+  <text x="620" y="114" class="mono" font-size="10.5" fill="#2e7de9">Python · Go · FastAPI · Kafka</text>
+
+  <rect x="606" y="126" width="3" height="24" rx="1.5" fill="#9854f1"/>
+  <text x="620" y="136" class="sans" font-size="13" font-weight="600" fill="#2c3245">AI &amp; Vision</text>
+  <text x="620" y="150" class="mono" font-size="10.5" fill="#9854f1">PyTorch · YOLOv8 · UNet · ROS 2</text>
+
+  <rect x="606" y="162" width="3" height="24" rx="1.5" fill="#007197"/>
+  <text x="620" y="172" class="sans" font-size="13" font-weight="600" fill="#2c3245">Automation</text>
+  <text x="620" y="186" class="mono" font-size="10.5" fill="#007197">n8n · MCP · Power Platform · REST</text>
+
+  <rect x="606" y="198" width="3" height="24" rx="1.5" fill="#8c6c3e"/>
+  <text x="620" y="208" class="sans" font-size="13" font-weight="600" fill="#2c3245">Cloud &amp; SecOps</text>
+  <text x="620" y="222" class="mono" font-size="10.5" fill="#8c6c3e">Docker · K8s · Wazuh · Cosign</text>
+
+  <!-- Bottom 2-Row Stack Dock (16 market-relevant pills, NO Rust / NO Swift) -->
+  <rect x="0.5" y="252.5" width="919" height="87" rx="11" fill="#f2f3f7" stroke="#d0d5e3" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(96, 266)">
+    <rect x="0" y="0" width="69" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="34.5" y="17" text-anchor="middle" class="mono" font-size="11" fill="#2c3245">Python</text>
+
+    <rect x="81" y="0" width="46" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="104" y="17" text-anchor="middle" class="mono" font-size="11" fill="#007197">Go</text>
+
+    <rect x="139" y="0" width="92" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="185" y="17" text-anchor="middle" class="mono" font-size="11" fill="#2e7de9">TypeScript</text>
+
+    <rect x="243" y="0" width="76" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="281" y="17" text-anchor="middle" class="mono" font-size="11" fill="#587539">FastAPI</text>
+
+    <rect x="331" y="0" width="96" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="379" y="17" text-anchor="middle" class="mono" font-size="11" fill="#2e7de9">PostgreSQL</text>
+
+    <rect x="439" y="0" width="64" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="471" y="17" text-anchor="middle" class="mono" font-size="11" fill="#f52a65">Redis</text>
+
+    <rect x="515" y="0" width="64" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="547" y="17" text-anchor="middle" class="mono" font-size="11" fill="#8c6c3e">Kafka</text>
+
+    <rect x="591" y="0" width="72" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="627" y="17" text-anchor="middle" class="mono" font-size="11" fill="#007197">Docker</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(88, 300)">
+    <rect x="0" y="0" width="96" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="48" y="17" text-anchor="middle" class="mono" font-size="11" fill="#2e7de9">Kubernetes</text>
+
+    <rect x="108" y="0" width="122" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="169" y="17" text-anchor="middle" class="mono" font-size="11" fill="#555c72">GitHub Actions</text>
+
+    <rect x="242" y="0" width="76" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="280" y="17" text-anchor="middle" class="mono" font-size="11" fill="#f52a65">PyTorch</text>
+
+    <rect x="330" y="0" width="64" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="362" y="17" text-anchor="middle" class="mono" font-size="11" fill="#9854f1">ROS 2</text>
+
+    <rect x="406" y="0" width="72" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="442" y="17" text-anchor="middle" class="mono" font-size="11" fill="#587539">OpenCV</text>
+
+    <rect x="490" y="0" width="52" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="516" y="17" text-anchor="middle" class="mono" font-size="11" fill="#8c6c3e">n8n</text>
+
+    <rect x="554" y="0" width="52" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="580" y="17" text-anchor="middle" class="mono" font-size="11" fill="#007197">MCP</text>
+
+    <rect x="618" y="0" width="66" height="26" rx="7" fill="#ffffff" stroke="#d0d5e3"/>
+    <text x="651" y="17" text-anchor="middle" class="mono" font-size="11" fill="#9854f1">Wazuh</text>
+  </g>
+</svg>
